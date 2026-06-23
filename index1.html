@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        input[type='text']{
+            border: 2px solid black;
+            background-color: black;
+            color: white;
+        }
+
+        button{
+            width:100px;
+            border-width: 6px;
+            transition: all 0.4s cubic-bezier(1, 0.07, 0, 1.02);
+
+            /* pseudo class */
+            &&:hover{
+                background-color: black;
+                color:wheat;
+            }
+        }
+
+        #para1{
+            background-color: blueviolet;
+            color:white;
+            font-size:20px;
+            /* pseudo element */
+            &&::first-letter{
+                font-size: 70px;
+            }
+
+            &&::first-line{
+                font-size:30px;
+            }
+        }
+
+
+    </style>
+</head>
+<body>
+    <input type="text">
+    <input type="password">
+    
+    <button>submit button</button>
+
+    <p id="para1">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio ut consequuntur debitis veniam, beatae mollitia sint accusamus commodi placeat maiores?
+    </p>
+</body>
+</html>
